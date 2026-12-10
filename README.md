@@ -2,24 +2,26 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](./LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20macOS%20arm64-blue.svg)](https://github.com/ruoshuidegit/happywan-frame-fixer/releases)
-[![TapxFlow](https://img.shields.io/badge/Powered%20by-TapxFlow%20%E6%85%A7%E6%A2%A6%20AI-f59e0b.svg)](https://www.tapxflow.com/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-TapxFlow%20%E6%85%A7%E6%A2%A6%20AI-f59e0b.svg)](https://www.tapxflow.com/)
 
 面向 **HappyWan** 等 AI 视频模型掉帧、卡顿、VFR 封装抖动问题的**跨平台本地免费补帧客户端**。
 基于 **Tauri v2 + Rust + RIFE v4.25 (Vulkan / Metal)**，零外部依赖，支持 NVIDIA / AMD / Intel 核显 / Apple Silicon 全显卡本地加速，视频完全不上传云端。
 
----
+## 赞助商
 
-> ### 慧梦 AI（TapxFlow）· 一站式自动短剧与画布平台
->
-> 本工具由 **[慧梦 AI · www.tapxflow.com](https://www.tapxflow.com/)** 开源维护。
->
-> - **一站式自动短剧生产**：从剧本、角色场景资产、分镜提示词到成片合成，全流程自动化交付。
-> - **可视化 AI 创作画布**：无限画布节点编排，多版本对比、首尾帧连贯控制与多模态参考管理。
-> - **主流视频模型一站聚合**：内置全能 2.5（Seedance）、HappyWan、万相 3.0 等一线模型，开箱即用。
->
-> 立即体验：**[https://www.tapxflow.com/](https://www.tapxflow.com/)**
-
----
+<table>
+  <tr>
+    <td align="center" width="210">
+      <a href="https://www.tapxflow.com/" target="_blank">
+        <img src="./docs/tapxflow-sponsor-logo.png" alt="TapxFlow 慧梦 AI" width="180" />
+      </a>
+    </td>
+    <td>
+      <strong>TapxFlow 慧梦 AI | 一站式自动短剧与无限画布创作平台</strong>
+      TapxFlow 提供全流程自动短剧生成与可视化 AI 创作画布服务，涵盖<strong>剧本工坊、短剧工作室、无限画布、视频复刻</strong>。一站聚合 <strong>全能 2.5（Seedance）/ HappyWan / 万相 3.0</strong> 等主流视频模型，支持多图参考、角色场景一致性与全流程成片。通过 <a href="https://www.tapxflow.com/" target="_blank"><strong>官网入口（www.tapxflow.com）</strong></a> 即可立即体验。
+    </td>
+  </tr>
+</table>
 
 ## 快速下载（开箱即用）
 
@@ -84,4 +86,4 @@ npm run tauri build
 
 ---
 
-**由 [慧梦 AI（TapxFlow）](https://www.tapxflow.com/) 出品**: 一站式自动短剧与可视化 AI 创作画布平台，欢迎访问 [https://www.tapxflow.com/](https://www.tapxflow.com/) 体验更多 AI 视频与短剧生产能力。
+感谢赞助商 **[TapxFlow 慧梦 AI](https://www.tapxflow.com/)** 支持: 一站式自动短剧与可视化 AI 创作画布平台。
