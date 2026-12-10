@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+dist-windows/
+release-zips/
+src-tauri/target/
+src-tauri/resources/bin/*
+!src-tauri/resources/bin/.gitkeep
+src-tauri/resources/models/rife-v4.25/*
+!src-tauri/resources/models/rife-v4.25/.gitkeep
