@@ -23,6 +23,12 @@
   </tr>
 </table>
 
+## 项目截图
+
+<p align="center">
+  <img src="./docs/framefixer-screenshot.png" alt="FrameFixer 桌面客户端项目截图" width="100%" />
+</p>
+
 ## 快速下载（开箱即用）
 
 前往 [GitHub Releases](https://github.com/ruoshuidegit/happywan-frame-fixer/releases/latest) 下载对应系统的安装包，内置 `rife-ncnn-vulkan`、`rife-v4.25` 模型权重与静态 `ffmpeg / ffprobe`，无需配置 Python / CUDA 环境：
