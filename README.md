@@ -26,7 +26,9 @@
 ## 项目截图
 
 <p align="center">
-  <img src="./docs/framefixer-screenshot.png" alt="FrameFixer 桌面客户端项目截图" width="100%" />
+  <a href="./docs/framefixer-screenshot.png">
+    <img src="./docs/framefixer-screenshot.png" alt="FrameFixer 桌面客户端项目截图（点击查看原尺寸）" width="100%" />
+  </a>
 </p>
 
 ## 快速下载（开箱即用）
